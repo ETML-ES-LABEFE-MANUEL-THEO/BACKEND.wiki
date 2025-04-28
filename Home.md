@@ -7,10 +7,4 @@ Ce wiki a pour objectif de centraliser toute la documentation, les guides, et le
 
 Le **Projet Z-Auction** est une plateforme en ligne d'enchères de lots proposée par l'équipe ZucchinIT. Ce dépôt concerne uniquement l'API (le backend) de la plateforme.
 
-## 🗂️ Structure du Wiki
-
-- [Architecture](https://github.com/ETML-ES-LABEFE-MANUEL-THEO/BACKEND/wiki)
-
----
-
 Bonne exploration ! 🌟
