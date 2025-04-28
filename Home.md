@@ -9,7 +9,7 @@ Le **Projet Z-Auction** est une plateforme en ligne d'enchères de lots proposé
 
 ## 🗂️ Structure du Wiki
 
-- [Architecture](./architecture.md)
+- [Architecture](https://github.com/ETML-ES-LABEFE-MANUEL-THEO/BACKEND/wiki)
 
 ---
 
