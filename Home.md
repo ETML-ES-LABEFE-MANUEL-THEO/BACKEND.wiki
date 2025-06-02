@@ -18,5 +18,13 @@ Bibliothèques et outils intégrés dans la stack:
 - [Axios](https://axios-http.com/): Client JS de requête HTTP.
 - [TailwindCSS](): Framework CSS.
 
+## 💡 Fonctionnalités
+
+ZAuction regorge de fonctionnalités user-friendly pour les utilisateurs de la plateforme, elles sont dressées dans ce use-case diagram :
+
+<img src="https://github.com/user-attachments/assets/84d974f3-a2a4-4360-a92f-362f712906ea" width="500" />  
+
+<br>
+<br>
 
 Bonne exploration ! 🌟
